@@ -23,7 +23,7 @@ titanic-knn-survival-prediction/
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/FotiosAp/titanic-knn-survival-prediction.git](https://github.com/FotiosAp/titanic-knn-survival-prediction.git)
+   git clone https://github.com/FotiosAp/titanic-knn-survival-prediction.git
    cd titanic-knn-survival-prediction
    ```
 
