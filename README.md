@@ -39,7 +39,7 @@ titanic-knn-survival-prediction/
 
 ## Technologies Used
 
-* **Python 3**
-* **pandas** & **NumPy** – Data manipulation and numerical operations
-* **scikit-learn** – Preprocessing, k-NN classifier, `GridSearchCV`, and evaluation metrics
-* **Matplotlib** & **Seaborn** – Confusion matrix visualization
+- **Python 3**
+- **pandas** & **NumPy** – Data manipulation and numerical operations
+- **scikit-learn** – Preprocessing, k-NN classifier, `GridSearchCV`, and evaluation metrics
+- **Matplotlib** & **Seaborn** – Confusion matrix visualization
